@@ -7,6 +7,9 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwindcss&logoColor=white)
 
+**Live demo:** [Water Refilling Station](https://next-js-supabase-roan.vercel.app/)
+
+![Water Refilling Station landing page](docs/landing-page.png)
 
 ---
 
